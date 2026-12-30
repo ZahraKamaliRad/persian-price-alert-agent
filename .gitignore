@@ -17,8 +17,8 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Local course handout and generated demo output
-/agenthon-session-01.pdf
+# Local reference material and generated demo output
+/*-session-*.pdf
 /result.html
 
 # Editors and operating systems

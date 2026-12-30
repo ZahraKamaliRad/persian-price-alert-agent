@@ -1,4 +1,4 @@
-"""Simulated market price database in rials (read-only helper for Session 01).
+"""Simulated market price database in rials (read-only).
 
 This module simulates a time-series price database for Iranian market assets.
 Your agent should read supported asset names dynamically from `list_assets()`

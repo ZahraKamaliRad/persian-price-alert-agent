@@ -2,7 +2,7 @@
 
 [راهنمای فارسی](README.fa.md)
 
-An educational Python project from Agenthon, session 1. A language model extracts a price alert from a Persian sentence. Python checks the request against the original message and finds the first matching price in a simulated market.
+This Python project shows how to turn a Persian message into a price alert. A language model extracts the alert conditions. Python checks them against the original message and finds the first matching price in a simulated market.
 
 > اگه دلار بالاتر از ۸۵٬۰۰۰ تومان رفت خبرم کن.
 
