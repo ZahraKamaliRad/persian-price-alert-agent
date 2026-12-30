@@ -1,0 +1,28 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local course handout and generated demo output
+/agenthon-session-01.pdf
+/result.html
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

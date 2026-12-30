@@ -1,0 +1,4 @@
+# Requires Python 3.11 or newer
+openai==3.76.1
+openai-agents==0.30.0
+pydantic==2.14.4
